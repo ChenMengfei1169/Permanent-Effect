@@ -1,0 +1,10 @@
+# 要持续的效果列表，每个效果格式: effect.minecraft.<效果名>
+# 示例:
+#   - effect.minecraft.night_vision
+#   - effect.minecraft.speed
+#   - effect.minecraft.water_breathing
+#   - effect.minecraft.fire_resistance
+effects:
+  - effect.minecraft.night_vision
+  # - effect.minecraft.speed
+  # - effect.minecraft.strength

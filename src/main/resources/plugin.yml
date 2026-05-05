@@ -1,0 +1,15 @@
+name: PermanentEffect
+version: 1.0-SNAPSHOT
+main: org.multidimensional.permanentEffect.PermanentEffect
+api-version: "1.21"
+author: YourName
+description: 为所有玩家提供持续的药水效果（可配置）
+commands:
+  permanenteffect:
+    description: 重载插件配置
+    usage: /permanenteffect reload
+    permission: permanenteffect.reload
+permissions:
+  permanenteffect.reload:
+    description: 允许重载配置
+    default: op
